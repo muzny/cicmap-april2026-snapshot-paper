@@ -1,0 +1,14 @@
+combination,size,at_least_count,at_least_pct
+"AI Capstone, Ethical AI",2,2,2.2
+"Data Science, ML",2,2,2.2
+"Ethical AI, NLP",2,2,2.2
+"ML, NLP",2,2,2.2
+AI Capstone,1,4,4.5
+Misc AI,1,4,4.5
+NLP,1,4,4.5
+Data Science,1,5,5.6
+"Deep Learning, ML",2,7,7.9
+"Ethical AI, ML",2,8,9.0
+Deep Learning,1,11,12.4
+Ethical AI,1,21,23.6
+ML,1,40,44.9

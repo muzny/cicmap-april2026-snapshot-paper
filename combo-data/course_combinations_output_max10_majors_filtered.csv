@@ -1,0 +1,420 @@
+combination,size,at_least_count,at_least_pct
+"AI Capstone, Computer Vision, Ethical AI, General AI, ML, Misc AI, NLP",7,2,3.0
+"AI Capstone, Computer Vision, Ethical AI, General AI, ML, NLP",6,4,6.1
+"AI Capstone, Computer Vision, Deep Learning, ML, Reinforcement Learning, Robotics",6,2,3.0
+"AI Capstone, Computer Vision, Ethical AI, General AI, ML, Misc AI",6,2,3.0
+"AI Capstone, Computer Vision, Ethical AI, General AI, Misc AI, NLP",6,2,3.0
+"AI Capstone, Computer Vision, Ethical AI, ML, Misc AI, NLP",6,2,3.0
+"AI Capstone, Computer Vision, Ethical AI, ML, Reinforcement Learning, Robotics",6,2,3.0
+"AI Capstone, Computer Vision, General AI, ML, Misc AI, NLP",6,2,3.0
+"AI Capstone, Computer Vision, General AI, ML, Reinforcement Learning, Robotics",6,2,3.0
+"AI Capstone, Ethical AI, General AI, ML, Misc AI, NLP",6,2,3.0
+"AI Capstone, Ethical AI, General AI, ML, Misc AI, Reinforcement Learning",6,2,3.0
+"Computer Vision, Ethical AI, General AI, ML, Misc AI, NLP",6,2,3.0
+"Computer Vision, General AI, ML, Misc AI, NLP, Reinforcement Learning",6,2,3.0
+"Computer Vision, General AI, ML, Misc AI, NLP, Robotics",6,2,3.0
+"Computer Vision, Ethical AI, General AI, ML, NLP",5,5,7.6
+"AI Capstone, Computer Vision, Ethical AI, General AI, ML",5,4,6.1
+"AI Capstone, Computer Vision, Ethical AI, General AI, NLP",5,4,6.1
+"AI Capstone, Computer Vision, Ethical AI, ML, NLP",5,4,6.1
+"AI Capstone, Computer Vision, General AI, ML, NLP",5,4,6.1
+"AI Capstone, Deep Learning, General AI, ML, NLP",5,4,6.1
+"AI Capstone, Ethical AI, General AI, ML, Misc AI",5,4,6.1
+"AI Capstone, Ethical AI, General AI, ML, NLP",5,4,6.1
+"Computer Vision, General AI, ML, Misc AI, NLP",5,4,6.1
+"Deep Learning, General AI, ML, Misc AI, NLP",5,4,6.1
+"AI Capstone, Computer Vision, ML, Reinforcement Learning, Robotics",5,3,4.5
+"AI Capstone, Deep Learning, Ethical AI, General AI, ML",5,3,4.5
+"AI Capstone, General AI, ML, Misc AI, NLP",5,3,4.5
+"AI Capstone, General AI, ML, Misc AI, Reinforcement Learning",5,3,4.5
+"Computer Vision, Deep Learning, Ethical AI, General AI, ML",5,3,4.5
+"Computer Vision, Ethical AI, General AI, ML, Misc AI",5,3,4.5
+"Data Science, Ethical AI, General AI, ML, Robotics",5,3,4.5
+"Deep Learning, Ethical AI, General AI, ML, Misc AI",5,3,4.5
+"Ethical AI, General AI, ML, Misc AI, NLP",5,3,4.5
+"General AI, ML, Misc AI, NLP, Reinforcement Learning",5,3,4.5
+"AI Capstone, Computer Vision, Deep Learning, Ethical AI, ML",5,2,3.0
+"AI Capstone, Computer Vision, Deep Learning, General AI, ML",5,2,3.0
+"AI Capstone, Computer Vision, Deep Learning, ML, Reinforcement Learning",5,2,3.0
+"AI Capstone, Computer Vision, Deep Learning, ML, Robotics",5,2,3.0
+"AI Capstone, Computer Vision, Deep Learning, Reinforcement Learning, Robotics",5,2,3.0
+"AI Capstone, Computer Vision, Ethical AI, General AI, Misc AI",5,2,3.0
+"AI Capstone, Computer Vision, Ethical AI, ML, Misc AI",5,2,3.0
+"AI Capstone, Computer Vision, Ethical AI, ML, Reinforcement Learning",5,2,3.0
+"AI Capstone, Computer Vision, Ethical AI, ML, Robotics",5,2,3.0
+"AI Capstone, Computer Vision, Ethical AI, Misc AI, NLP",5,2,3.0
+"AI Capstone, Computer Vision, Ethical AI, Reinforcement Learning, Robotics",5,2,3.0
+"AI Capstone, Computer Vision, General AI, ML, Misc AI",5,2,3.0
+"AI Capstone, Computer Vision, General AI, ML, Reinforcement Learning",5,2,3.0
+"AI Capstone, Computer Vision, General AI, ML, Robotics",5,2,3.0
+"AI Capstone, Computer Vision, General AI, Misc AI, NLP",5,2,3.0
+"AI Capstone, Computer Vision, General AI, Reinforcement Learning, Robotics",5,2,3.0
+"AI Capstone, Computer Vision, ML, Misc AI, NLP",5,2,3.0
+"AI Capstone, Data Science, Ethical AI, General AI, ML",5,2,3.0
+"AI Capstone, Data Science, General AI, ML, NLP",5,2,3.0
+"AI Capstone, Deep Learning, General AI, ML, Misc AI",5,2,3.0
+"AI Capstone, Deep Learning, ML, Reinforcement Learning, Robotics",5,2,3.0
+"AI Capstone, Ethical AI, General AI, ML, Reinforcement Learning",5,2,3.0
+"AI Capstone, Ethical AI, General AI, Misc AI, NLP",5,2,3.0
+"AI Capstone, Ethical AI, General AI, Misc AI, Reinforcement Learning",5,2,3.0
+"AI Capstone, Ethical AI, ML, Misc AI, NLP",5,2,3.0
+"AI Capstone, Ethical AI, ML, Misc AI, Reinforcement Learning",5,2,3.0
+"AI Capstone, Ethical AI, ML, Reinforcement Learning, Robotics",5,2,3.0
+"AI Capstone, General AI, ML, Reinforcement Learning, Robotics",5,2,3.0
+"Computer Vision, Deep Learning, ML, Reinforcement Learning, Robotics",5,2,3.0
+"Computer Vision, Ethical AI, General AI, Misc AI, NLP",5,2,3.0
+"Computer Vision, Ethical AI, ML, Misc AI, NLP",5,2,3.0
+"Computer Vision, Ethical AI, ML, Reinforcement Learning, Robotics",5,2,3.0
+"Computer Vision, General AI, ML, Misc AI, Reinforcement Learning",5,2,3.0
+"Computer Vision, General AI, ML, Misc AI, Robotics",5,2,3.0
+"Computer Vision, General AI, ML, NLP, Reinforcement Learning",5,2,3.0
+"Computer Vision, General AI, ML, NLP, Robotics",5,2,3.0
+"Computer Vision, General AI, ML, Reinforcement Learning, Robotics",5,2,3.0
+"Computer Vision, General AI, Misc AI, NLP, Reinforcement Learning",5,2,3.0
+"Computer Vision, General AI, Misc AI, NLP, Robotics",5,2,3.0
+"Computer Vision, ML, Misc AI, NLP, Reinforcement Learning",5,2,3.0
+"Computer Vision, ML, Misc AI, NLP, Robotics",5,2,3.0
+"Data Science, Ethical AI, General AI, ML, NLP",5,2,3.0
+"Deep Learning, Ethical AI, General AI, ML, NLP",5,2,3.0
+"Deep Learning, General AI, ML, NLP, Reinforcement Learning",5,2,3.0
+"Ethical AI, General AI, ML, Misc AI, Reinforcement Learning",5,2,3.0
+"Ethical AI, General AI, ML, NLP, Robotics",5,2,3.0
+"General AI, ML, Misc AI, NLP, Robotics",5,2,3.0
+"AI Capstone, Ethical AI, General AI, ML",4,9,13.6
+"Deep Learning, General AI, ML, NLP",4,9,13.6
+"General AI, ML, Misc AI, NLP",4,8,12.1
+"AI Capstone, Deep Learning, General AI, ML",4,7,10.6
+"AI Capstone, General AI, ML, NLP",4,7,10.6
+"Computer Vision, Ethical AI, General AI, ML",4,7,10.6
+"Computer Vision, General AI, ML, NLP",4,7,10.6
+"Deep Learning, Ethical AI, General AI, ML",4,7,10.6
+"Deep Learning, General AI, ML, Misc AI",4,7,10.6
+"Ethical AI, General AI, ML, NLP",4,7,10.6
+"AI Capstone, Ethical AI, General AI, NLP",4,6,9.1
+"AI Capstone, General AI, ML, Misc AI",4,6,9.1
+"Data Science, Ethical AI, General AI, ML",4,6,9.1
+"Ethical AI, General AI, ML, Misc AI",4,6,9.1
+"AI Capstone, Computer Vision, Ethical AI, ML",4,5,7.6
+"AI Capstone, Computer Vision, General AI, ML",4,5,7.6
+"Computer Vision, Ethical AI, General AI, NLP",4,5,7.6
+"Computer Vision, Ethical AI, ML, NLP",4,5,7.6
+"Computer Vision, General AI, ML, Misc AI",4,5,7.6
+"Computer Vision, General AI, Misc AI, NLP",4,5,7.6
+"Computer Vision, ML, Misc AI, NLP",4,5,7.6
+"Deep Learning, General AI, Misc AI, NLP",4,5,7.6
+"Deep Learning, ML, Misc AI, NLP",4,5,7.6
+"General AI, ML, Misc AI, Reinforcement Learning",4,5,7.6
+"AI Capstone, Computer Vision, Ethical AI, General AI",4,4,6.1
+"AI Capstone, Computer Vision, Ethical AI, NLP",4,4,6.1
+"AI Capstone, Computer Vision, General AI, NLP",4,4,6.1
+"AI Capstone, Computer Vision, ML, NLP",4,4,6.1
+"AI Capstone, Deep Learning, Ethical AI, ML",4,4,6.1
+"AI Capstone, Deep Learning, General AI, NLP",4,4,6.1
+"AI Capstone, Deep Learning, ML, NLP",4,4,6.1
+"AI Capstone, Ethical AI, General AI, Misc AI",4,4,6.1
+"AI Capstone, Ethical AI, ML, Misc AI",4,4,6.1
+"AI Capstone, Ethical AI, ML, NLP",4,4,6.1
+"AI Capstone, General AI, ML, Reinforcement Learning",4,4,6.1
+"Computer Vision, Deep Learning, Ethical AI, ML",4,4,6.1
+"Computer Vision, Deep Learning, General AI, ML",4,4,6.1
+"Deep Learning, General AI, ML, Reinforcement Learning",4,4,6.1
+"Ethical AI, General AI, ML, Robotics",4,4,6.1
+"General AI, ML, NLP, Reinforcement Learning",4,4,6.1
+"General AI, ML, NLP, Robotics",4,4,6.1
+"AI Capstone, Computer Vision, Deep Learning, General AI",4,3,4.5
+"AI Capstone, Computer Vision, Deep Learning, ML",4,3,4.5
+"AI Capstone, Computer Vision, ML, Reinforcement Learning",4,3,4.5
+"AI Capstone, Computer Vision, ML, Robotics",4,3,4.5
+"AI Capstone, Computer Vision, Reinforcement Learning, Robotics",4,3,4.5
+"AI Capstone, Data Science, General AI, ML",4,3,4.5
+"AI Capstone, Deep Learning, Ethical AI, General AI",4,3,4.5
+"AI Capstone, Ethical AI, ML, Reinforcement Learning",4,3,4.5
+"AI Capstone, General AI, Misc AI, NLP",4,3,4.5
+"AI Capstone, General AI, Misc AI, Reinforcement Learning",4,3,4.5
+"AI Capstone, ML, Misc AI, NLP",4,3,4.5
+"AI Capstone, ML, Misc AI, Reinforcement Learning",4,3,4.5
+"AI Capstone, ML, Reinforcement Learning, Robotics",4,3,4.5
+"Computer Vision, Deep Learning, Ethical AI, General AI",4,3,4.5
+"Computer Vision, Ethical AI, General AI, Misc AI",4,3,4.5
+"Computer Vision, Ethical AI, ML, Misc AI",4,3,4.5
+"Computer Vision, General AI, ML, Reinforcement Learning",4,3,4.5
+"Computer Vision, General AI, ML, Robotics",4,3,4.5
+"Computer Vision, ML, Reinforcement Learning, Robotics",4,3,4.5
+"Data Science, Ethical AI, General AI, Robotics",4,3,4.5
+"Data Science, Ethical AI, ML, Robotics",4,3,4.5
+"Data Science, General AI, ML, NLP",4,3,4.5
+"Data Science, General AI, ML, Robotics",4,3,4.5
+"Data Science, General AI, NLP, Robotics",4,3,4.5
+"Deep Learning, Ethical AI, General AI, Misc AI",4,3,4.5
+"Deep Learning, Ethical AI, ML, Misc AI",4,3,4.5
+"Ethical AI, General AI, ML, Reinforcement Learning",4,3,4.5
+"Ethical AI, General AI, Misc AI, NLP",4,3,4.5
+"Ethical AI, ML, Misc AI, NLP",4,3,4.5
+"General AI, Misc AI, NLP, Reinforcement Learning",4,3,4.5
+"ML, Misc AI, NLP, Reinforcement Learning",4,3,4.5
+"AI Capstone, Computer Vision, Deep Learning, Ethical AI",4,2,3.0
+"AI Capstone, Computer Vision, Deep Learning, Reinforcement Learning",4,2,3.0
+"AI Capstone, Computer Vision, Deep Learning, Robotics",4,2,3.0
+"AI Capstone, Computer Vision, Ethical AI, Misc AI",4,2,3.0
+"AI Capstone, Computer Vision, Ethical AI, Reinforcement Learning",4,2,3.0
+"AI Capstone, Computer Vision, Ethical AI, Robotics",4,2,3.0
+"AI Capstone, Computer Vision, General AI, Misc AI",4,2,3.0
+"AI Capstone, Computer Vision, General AI, Reinforcement Learning",4,2,3.0
+"AI Capstone, Computer Vision, General AI, Robotics",4,2,3.0
+"AI Capstone, Computer Vision, ML, Misc AI",4,2,3.0
+"AI Capstone, Computer Vision, Misc AI, NLP",4,2,3.0
+"AI Capstone, Data Science, Ethical AI, General AI",4,2,3.0
+"AI Capstone, Data Science, Ethical AI, ML",4,2,3.0
+"AI Capstone, Data Science, General AI, NLP",4,2,3.0
+"AI Capstone, Data Science, ML, NLP",4,2,3.0
+"AI Capstone, Deep Learning, General AI, Misc AI",4,2,3.0
+"AI Capstone, Deep Learning, ML, Misc AI",4,2,3.0
+"AI Capstone, Deep Learning, ML, Reinforcement Learning",4,2,3.0
+"AI Capstone, Deep Learning, ML, Robotics",4,2,3.0
+"AI Capstone, Deep Learning, Reinforcement Learning, Robotics",4,2,3.0
+"AI Capstone, Ethical AI, General AI, Reinforcement Learning",4,2,3.0
+"AI Capstone, Ethical AI, ML, Robotics",4,2,3.0
+"AI Capstone, Ethical AI, Misc AI, NLP",4,2,3.0
+"AI Capstone, Ethical AI, Misc AI, Reinforcement Learning",4,2,3.0
+"AI Capstone, Ethical AI, Reinforcement Learning, Robotics",4,2,3.0
+"AI Capstone, General AI, ML, Robotics",4,2,3.0
+"AI Capstone, General AI, Reinforcement Learning, Robotics",4,2,3.0
+"Computer Vision, Data Science, General AI, NLP",4,2,3.0
+"Computer Vision, Deep Learning, General AI, Misc AI",4,2,3.0
+"Computer Vision, Deep Learning, General AI, NLP",4,2,3.0
+"Computer Vision, Deep Learning, ML, Misc AI",4,2,3.0
+"Computer Vision, Deep Learning, ML, NLP",4,2,3.0
+"Computer Vision, Deep Learning, ML, Reinforcement Learning",4,2,3.0
+"Computer Vision, Deep Learning, ML, Robotics",4,2,3.0
+"Computer Vision, Deep Learning, Misc AI, NLP",4,2,3.0
+"Computer Vision, Deep Learning, Reinforcement Learning, Robotics",4,2,3.0
+"Computer Vision, Ethical AI, ML, Reinforcement Learning",4,2,3.0
+"Computer Vision, Ethical AI, ML, Robotics",4,2,3.0
+"Computer Vision, Ethical AI, Misc AI, NLP",4,2,3.0
+"Computer Vision, Ethical AI, Reinforcement Learning, Robotics",4,2,3.0
+"Computer Vision, General AI, Misc AI, Reinforcement Learning",4,2,3.0
+"Computer Vision, General AI, Misc AI, Robotics",4,2,3.0
+"Computer Vision, General AI, NLP, Reinforcement Learning",4,2,3.0
+"Computer Vision, General AI, NLP, Robotics",4,2,3.0
+"Computer Vision, General AI, Reinforcement Learning, Robotics",4,2,3.0
+"Computer Vision, ML, Misc AI, Reinforcement Learning",4,2,3.0
+"Computer Vision, ML, Misc AI, Robotics",4,2,3.0
+"Computer Vision, ML, NLP, Reinforcement Learning",4,2,3.0
+"Computer Vision, ML, NLP, Robotics",4,2,3.0
+"Computer Vision, Misc AI, NLP, Reinforcement Learning",4,2,3.0
+"Computer Vision, Misc AI, NLP, Robotics",4,2,3.0
+"Data Science, Deep Learning, General AI, Misc AI",4,2,3.0
+"Data Science, Deep Learning, General AI, NLP",4,2,3.0
+"Data Science, Ethical AI, General AI, NLP",4,2,3.0
+"Data Science, Ethical AI, ML, NLP",4,2,3.0
+"Deep Learning, Ethical AI, General AI, NLP",4,2,3.0
+"Deep Learning, Ethical AI, ML, NLP",4,2,3.0
+"Deep Learning, Ethical AI, ML, Reinforcement Learning",4,2,3.0
+"Deep Learning, General AI, ML, Robotics",4,2,3.0
+"Deep Learning, General AI, NLP, Reinforcement Learning",4,2,3.0
+"Deep Learning, ML, NLP, Reinforcement Learning",4,2,3.0
+"Deep Learning, ML, Reinforcement Learning, Robotics",4,2,3.0
+"Ethical AI, General AI, Misc AI, Reinforcement Learning",4,2,3.0
+"Ethical AI, General AI, NLP, Robotics",4,2,3.0
+"Ethical AI, ML, Misc AI, Reinforcement Learning",4,2,3.0
+"Ethical AI, ML, NLP, Robotics",4,2,3.0
+"Ethical AI, ML, Reinforcement Learning, Robotics",4,2,3.0
+"General AI, ML, Misc AI, Robotics",4,2,3.0
+"General AI, ML, Reinforcement Learning, Robotics",4,2,3.0
+"General AI, Misc AI, NLP, Robotics",4,2,3.0
+"ML, Misc AI, NLP, Robotics",4,2,3.0
+"Ethical AI, General AI, ML",3,21,31.8
+"Deep Learning, General AI, ML",3,17,25.8
+"General AI, ML, NLP",3,17,25.8
+"AI Capstone, General AI, ML",3,16,24.2
+"General AI, ML, Misc AI",3,14,21.2
+"AI Capstone, Ethical AI, General AI",3,11,16.7
+"Computer Vision, General AI, ML",3,11,16.7
+"Data Science, General AI, ML",3,11,16.7
+"AI Capstone, Ethical AI, ML",3,10,15.2
+"Deep Learning, General AI, Misc AI",3,10,15.2
+"Deep Learning, General AI, NLP",3,10,15.2
+"Deep Learning, ML, NLP",3,10,15.2
+"AI Capstone, General AI, NLP",3,9,13.6
+"Deep Learning, ML, Misc AI",3,9,13.6
+"Ethical AI, General AI, NLP",3,9,13.6
+"General AI, Misc AI, NLP",3,9,13.6
+"ML, Misc AI, NLP",3,9,13.6
+"AI Capstone, Deep Learning, General AI",3,8,12.1
+"AI Capstone, Deep Learning, ML",3,8,12.1
+"Computer Vision, Ethical AI, ML",3,8,12.1
+"Computer Vision, General AI, NLP",3,8,12.1
+"Computer Vision, ML, NLP",3,8,12.1
+"Deep Learning, Ethical AI, ML",3,8,12.1
+"General AI, ML, Reinforcement Learning",3,8,12.1
+"AI Capstone, General AI, Misc AI",3,7,10.6
+"AI Capstone, ML, NLP",3,7,10.6
+"Computer Vision, Ethical AI, General AI",3,7,10.6
+"Deep Learning, Ethical AI, General AI",3,7,10.6
+"Ethical AI, General AI, Misc AI",3,7,10.6
+"Ethical AI, ML, NLP",3,7,10.6
+"General AI, ML, Robotics",3,7,10.6
+"AI Capstone, Computer Vision, General AI",3,6,9.1
+"AI Capstone, Computer Vision, ML",3,6,9.1
+"AI Capstone, Ethical AI, NLP",3,6,9.1
+"AI Capstone, ML, Misc AI",3,6,9.1
+"Computer Vision, Deep Learning, General AI",3,6,9.1
+"Computer Vision, Deep Learning, ML",3,6,9.1
+"Computer Vision, General AI, Misc AI",3,6,9.1
+"Computer Vision, ML, Misc AI",3,6,9.1
+"Computer Vision, Misc AI, NLP",3,6,9.1
+"Data Science, Ethical AI, General AI",3,6,9.1
+"Data Science, Ethical AI, ML",3,6,9.1
+"Data Science, General AI, NLP",3,6,9.1
+"Deep Learning, Misc AI, NLP",3,6,9.1
+"Ethical AI, ML, Misc AI",3,6,9.1
+"General AI, NLP, Robotics",3,6,9.1
+"AI Capstone, Computer Vision, Ethical AI",3,5,7.6
+"AI Capstone, ML, Reinforcement Learning",3,5,7.6
+"Computer Vision, Ethical AI, NLP",3,5,7.6
+"Data Science, General AI, Robotics",3,5,7.6
+"Deep Learning, ML, Reinforcement Learning",3,5,7.6
+"Ethical AI, ML, Robotics",3,5,7.6
+"General AI, Misc AI, Reinforcement Learning",3,5,7.6
+"ML, Misc AI, Reinforcement Learning",3,5,7.6
+"AI Capstone, Computer Vision, Deep Learning",3,4,6.1
+"AI Capstone, Computer Vision, NLP",3,4,6.1
+"AI Capstone, Deep Learning, Ethical AI",3,4,6.1
+"AI Capstone, Deep Learning, NLP",3,4,6.1
+"AI Capstone, Ethical AI, Misc AI",3,4,6.1
+"AI Capstone, General AI, Reinforcement Learning",3,4,6.1
+"Computer Vision, Deep Learning, Ethical AI",3,4,6.1
+"Computer Vision, ML, Reinforcement Learning",3,4,6.1
+"Computer Vision, ML, Robotics",3,4,6.1
+"Deep Learning, General AI, Reinforcement Learning",3,4,6.1
+"Ethical AI, General AI, Robotics",3,4,6.1
+"Ethical AI, ML, Reinforcement Learning",3,4,6.1
+"General AI, NLP, Reinforcement Learning",3,4,6.1
+"ML, NLP, Reinforcement Learning",3,4,6.1
+"ML, NLP, Robotics",3,4,6.1
+"AI Capstone, Computer Vision, Reinforcement Learning",3,3,4.5
+"AI Capstone, Computer Vision, Robotics",3,3,4.5
+"AI Capstone, Data Science, General AI",3,3,4.5
+"AI Capstone, Data Science, ML",3,3,4.5
+"AI Capstone, Ethical AI, Reinforcement Learning",3,3,4.5
+"AI Capstone, ML, Robotics",3,3,4.5
+"AI Capstone, Misc AI, NLP",3,3,4.5
+"AI Capstone, Misc AI, Reinforcement Learning",3,3,4.5
+"AI Capstone, Reinforcement Learning, Robotics",3,3,4.5
+"Computer Vision, Deep Learning, Misc AI",3,3,4.5
+"Computer Vision, Deep Learning, NLP",3,3,4.5
+"Computer Vision, Ethical AI, Misc AI",3,3,4.5
+"Computer Vision, General AI, Reinforcement Learning",3,3,4.5
+"Computer Vision, General AI, Robotics",3,3,4.5
+"Computer Vision, Reinforcement Learning, Robotics",3,3,4.5
+"Data Science, Deep Learning, General AI",3,3,4.5
+"Data Science, Ethical AI, Robotics",3,3,4.5
+"Data Science, ML, NLP",3,3,4.5
+"Data Science, ML, Robotics",3,3,4.5
+"Data Science, NLP, Robotics",3,3,4.5
+"Deep Learning, Ethical AI, Misc AI",3,3,4.5
+"Deep Learning, ML, Robotics",3,3,4.5
+"Ethical AI, General AI, Reinforcement Learning",3,3,4.5
+"Ethical AI, Misc AI, NLP",3,3,4.5
+"ML, Reinforcement Learning, Robotics",3,3,4.5
+"Misc AI, NLP, Reinforcement Learning",3,3,4.5
+"AI Capstone, Computer Vision, Misc AI",3,2,3.0
+"AI Capstone, Data Science, Ethical AI",3,2,3.0
+"AI Capstone, Data Science, NLP",3,2,3.0
+"AI Capstone, Deep Learning, Misc AI",3,2,3.0
+"AI Capstone, Deep Learning, Reinforcement Learning",3,2,3.0
+"AI Capstone, Deep Learning, Robotics",3,2,3.0
+"AI Capstone, Ethical AI, Robotics",3,2,3.0
+"AI Capstone, General AI, Robotics",3,2,3.0
+"Computer Vision, Data Science, General AI",3,2,3.0
+"Computer Vision, Data Science, NLP",3,2,3.0
+"Computer Vision, Deep Learning, Reinforcement Learning",3,2,3.0
+"Computer Vision, Deep Learning, Robotics",3,2,3.0
+"Computer Vision, Ethical AI, Reinforcement Learning",3,2,3.0
+"Computer Vision, Ethical AI, Robotics",3,2,3.0
+"Computer Vision, Misc AI, Reinforcement Learning",3,2,3.0
+"Computer Vision, Misc AI, Robotics",3,2,3.0
+"Computer Vision, NLP, Reinforcement Learning",3,2,3.0
+"Computer Vision, NLP, Robotics",3,2,3.0
+"Data Science, Deep Learning, ML",3,2,3.0
+"Data Science, Deep Learning, Misc AI",3,2,3.0
+"Data Science, Deep Learning, NLP",3,2,3.0
+"Data Science, Ethical AI, NLP",3,2,3.0
+"Data Science, General AI, Misc AI",3,2,3.0
+"Deep Learning, Ethical AI, NLP",3,2,3.0
+"Deep Learning, Ethical AI, Reinforcement Learning",3,2,3.0
+"Deep Learning, General AI, Robotics",3,2,3.0
+"Deep Learning, NLP, Reinforcement Learning",3,2,3.0
+"Deep Learning, Reinforcement Learning, Robotics",3,2,3.0
+"Ethical AI, Misc AI, Reinforcement Learning",3,2,3.0
+"Ethical AI, NLP, Robotics",3,2,3.0
+"Ethical AI, Reinforcement Learning, Robotics",3,2,3.0
+"General AI, Misc AI, Robotics",3,2,3.0
+"General AI, Reinforcement Learning, Robotics",3,2,3.0
+"ML, Misc AI, Robotics",3,2,3.0
+"Misc AI, NLP, Robotics",3,2,3.0
+"General AI, ML",2,46,69.7
+"Ethical AI, General AI",2,24,36.4
+"Ethical AI, ML",2,22,33.3
+"General AI, NLP",2,22,33.3
+"Deep Learning, General AI",2,21,31.8
+"Deep Learning, ML",2,21,31.8
+"AI Capstone, General AI",2,20,30.3
+"General AI, Misc AI",2,20,30.3
+"ML, NLP",2,18,27.3
+"AI Capstone, ML",2,17,25.8
+"Data Science, General AI",2,16,24.2
+"ML, Misc AI",2,16,24.2
+"Computer Vision, General AI",2,13,19.7
+"Computer Vision, ML",2,13,19.7
+"AI Capstone, Ethical AI",2,12,18.2
+"Data Science, ML",2,12,18.2
+"Deep Learning, Misc AI",2,12,18.2
+"Deep Learning, NLP",2,11,16.7
+"Misc AI, NLP",2,10,15.2
+"AI Capstone, Deep Learning",2,9,13.6
+"AI Capstone, NLP",2,9,13.6
+"Computer Vision, NLP",2,9,13.6
+"Ethical AI, NLP",2,9,13.6
+"General AI, Robotics",2,9,13.6
+"ML, Reinforcement Learning",2,9,13.6
+"Computer Vision, Deep Learning",2,8,12.1
+"Computer Vision, Ethical AI",2,8,12.1
+"Deep Learning, Ethical AI",2,8,12.1
+"General AI, Reinforcement Learning",2,8,12.1
+"ML, Robotics",2,8,12.1
+"AI Capstone, Computer Vision",2,7,10.6
+"AI Capstone, Misc AI",2,7,10.6
+"Computer Vision, Misc AI",2,7,10.6
+"Ethical AI, Misc AI",2,7,10.6
+"Data Science, Ethical AI",2,6,9.1
+"Data Science, NLP",2,6,9.1
+"NLP, Robotics",2,6,9.1
+"AI Capstone, Reinforcement Learning",2,5,7.6
+"Data Science, Robotics",2,5,7.6
+"Deep Learning, Reinforcement Learning",2,5,7.6
+"Ethical AI, Robotics",2,5,7.6
+"Misc AI, Reinforcement Learning",2,5,7.6
+"Computer Vision, Reinforcement Learning",2,4,6.1
+"Computer Vision, Robotics",2,4,6.1
+"Data Science, Deep Learning",2,4,6.1
+"Ethical AI, Reinforcement Learning",2,4,6.1
+"NLP, Reinforcement Learning",2,4,6.1
+"AI Capstone, Data Science",2,3,4.5
+"AI Capstone, Robotics",2,3,4.5
+"Deep Learning, Robotics",2,3,4.5
+"Reinforcement Learning, Robotics",2,3,4.5
+"Computer Vision, Data Science",2,2,3.0
+"Data Science, Misc AI",2,2,3.0
+"Misc AI, Robotics",2,2,3.0
+General AI,1,61,92.4
+ML,1,51,77.3
+Deep Learning,1,25,37.9
+Ethical AI,1,25,37.9
+NLP,1,23,34.8
+Misc AI,1,22,33.3
+AI Capstone,1,21,31.8
+Data Science,1,17,25.8
+Computer Vision,1,15,22.7
+Robotics,1,10,15.2
+Reinforcement Learning,1,9,13.6
